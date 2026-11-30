@@ -1,8 +1,64 @@
 {
-  "generated": "2026-11-30T11:08:21.000936+00:00",
+  "generated": "2026-11-30T13:08:21.270707+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "AT 2026aleq",
+      "url": "https://www.wis-tns.org/object/2026aleq",
+      "objectId": "227001",
+      "received": "2026-11-30 12:48:17",
+      "receivedTimestamp": "2026-11-30T12:48:17+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-11-30 03:50:00.009",
+      "discoveryMag": "23.3229",
+      "discoveryMagFilter": "162",
+      "lastModified": "2026-11-30 12:48:22",
+      "reportingGroup": "ALeRCE"
+    },
+    {
+      "name": "AT 2026alep",
+      "url": "https://www.wis-tns.org/object/2026alep",
+      "objectId": "227000",
+      "received": "2026-11-30 12:48:17",
+      "receivedTimestamp": "2026-11-30T12:48:17+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-11-30 02:34:33.857",
+      "discoveryMag": "21.3942",
+      "discoveryMagFilter": "164",
+      "lastModified": "2026-11-30 12:48:22",
+      "reportingGroup": "ALeRCE"
+    },
+    {
+      "name": "AT 2026aleo",
+      "url": "https://www.wis-tns.org/object/2026aleo",
+      "objectId": "226999",
+      "received": "2026-11-30 12:48:17",
+      "receivedTimestamp": "2026-11-30T12:48:17+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-11-30 01:45:03.301",
+      "discoveryMag": "22.9131",
+      "discoveryMagFilter": "162",
+      "lastModified": "2026-11-30 12:48:21",
+      "reportingGroup": "ALeRCE"
+    },
+    {
+      "name": "AT 2026alen",
+      "url": "https://www.wis-tns.org/object/2026alen",
+      "objectId": "226998",
+      "received": "2026-11-30 12:48:17",
+      "receivedTimestamp": "2026-11-30T12:48:17+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-11-29 03:36:28.931",
+      "discoveryMag": "23.3554",
+      "discoveryMagFilter": "161",
+      "lastModified": "2026-11-30 12:48:20",
+      "reportingGroup": "ALeRCE"
+    },
     {
       "name": "AT 2026alem",
       "url": "https://www.wis-tns.org/object/2026alem",
@@ -366,62 +422,6 @@
       "discoveryMagFilter": "120",
       "lastModified": "2026-11-30 08:26:31",
       "reportingGroup": "GOTO"
-    },
-    {
-      "name": "AT 2026aldn",
-      "url": "https://www.wis-tns.org/object/2026aldn",
-      "objectId": "226972",
-      "received": "2026-11-30 07:45:36",
-      "receivedTimestamp": "2026-11-30T07:45:36+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-29 18:49:26.112",
-      "discoveryMag": "18.74",
-      "discoveryMagFilter": "1",
-      "lastModified": "2026-11-30 07:45:37",
-      "reportingGroup": "None"
-    },
-    {
-      "name": "AT 2026aldm",
-      "url": "https://www.wis-tns.org/object/2026aldm",
-      "objectId": "226971",
-      "received": "2026-11-30 07:38:42",
-      "receivedTimestamp": "2026-11-30T07:38:42+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-03 05:50:58.997",
-      "discoveryMag": "20.1032",
-      "discoveryMagFilter": "111",
-      "lastModified": "2026-11-30 07:38:45",
-      "reportingGroup": "ZTF"
-    },
-    {
-      "name": "SN 2026akgw",
-      "url": "https://www.wis-tns.org/object/2026akgw",
-      "objectId": "226369",
-      "received": "2026-11-19 22:17:16",
-      "receivedTimestamp": "2026-11-19T22:17:16+00:00",
-      "objectType": "SN",
-      "classification": "SN Ia",
-      "discoveryDate": "2026-11-15 19:41:38.112",
-      "discoveryMag": "19.98",
-      "discoveryMagFilter": "120",
-      "lastModified": "2026-11-30 07:26:02",
-      "reportingGroup": "GOTO"
-    },
-    {
-      "name": "AT 2026aldl",
-      "url": "https://www.wis-tns.org/object/2026aldl",
-      "objectId": "226970",
-      "received": "2026-11-30 07:12:45",
-      "receivedTimestamp": "2026-11-30T07:12:45+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-29 06:08:50.997",
-      "discoveryMag": "19.7569",
-      "discoveryMagFilter": "112",
-      "lastModified": "2026-11-30 07:12:48",
-      "reportingGroup": "ZTF"
     }
   ]
 }
