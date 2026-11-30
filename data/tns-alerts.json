@@ -1,8 +1,22 @@
 {
-  "generated": "2026-11-30T05:08:15.345149+00:00",
+  "generated": "2026-11-30T07:08:16.048717+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "SN 2026aklm",
+      "url": "https://www.wis-tns.org/object/2026aklm",
+      "objectId": "226492",
+      "received": "2026-11-22 07:26:06",
+      "receivedTimestamp": "2026-11-22T07:26:06+00:00",
+      "objectType": "SN",
+      "classification": "SN Ia",
+      "discoveryDate": "2026-11-18 09:24:20.998",
+      "discoveryMag": "19.2148",
+      "discoveryMagFilter": "111",
+      "lastModified": "2026-11-30 06:38:03",
+      "reportingGroup": "ZTF"
+    },
     {
       "name": "AT 2026aldk",
       "url": "https://www.wis-tns.org/object/2026aldk",
@@ -408,20 +422,6 @@
       "discoveryMagFilter": "120",
       "lastModified": "2026-11-29 17:22:38",
       "reportingGroup": "GOTO"
-    },
-    {
-      "name": "AT 2026alcp",
-      "url": "https://www.wis-tns.org/object/2026alcp",
-      "objectId": "226948",
-      "received": "2026-11-29 17:04:18",
-      "receivedTimestamp": "2026-11-29T17:04:18+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-26 12:29:28.003",
-      "discoveryMag": "19.9311",
-      "discoveryMagFilter": "111",
-      "lastModified": "2026-11-29 17:04:21",
-      "reportingGroup": "ZTF"
     }
   ]
 }
