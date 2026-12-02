@@ -1,8 +1,36 @@
 {
-  "generated": "2026-12-02T00:08:29.945173+00:00",
+  "generated": "2026-12-02T04:08:35.365161+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "SN 2026ajfo",
+      "url": "https://www.wis-tns.org/object/2026ajfo",
+      "objectId": "225649",
+      "received": "2026-11-11 19:52:02",
+      "receivedTimestamp": "2026-11-11T19:52:02+00:00",
+      "objectType": "SN",
+      "classification": "SN Ia",
+      "discoveryDate": "2026-11-10 10:19:47.000",
+      "discoveryMag": "20.2983",
+      "discoveryMagFilter": "110",
+      "lastModified": "2026-12-02 03:31:20",
+      "reportingGroup": "ZTF"
+    },
+    {
+      "name": "AT 2026allv",
+      "url": "https://www.wis-tns.org/object/2026allv",
+      "objectId": "227188",
+      "received": "2026-12-02 03:12:47",
+      "receivedTimestamp": "2026-12-02T03:12:47+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-11-28 01:23:08.000",
+      "discoveryMag": "23.786",
+      "discoveryMagFilter": "162",
+      "lastModified": "2026-12-02 03:12:48",
+      "reportingGroup": "None"
+    },
     {
       "name": "AT 2026allu",
       "url": "https://www.wis-tns.org/object/2026allu",
@@ -393,34 +421,6 @@
       "discoveryMag": "22.22",
       "discoveryMagFilter": "162",
       "lastModified": "2026-12-01 20:29:17",
-      "reportingGroup": "SGLF"
-    },
-    {
-      "name": "AT 2026alli",
-      "url": "https://www.wis-tns.org/object/2026alli",
-      "objectId": "227175",
-      "received": "2026-12-01 20:23:38",
-      "receivedTimestamp": "2026-12-01T20:23:38+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-22 13:10:33.003",
-      "discoveryMag": "19.276",
-      "discoveryMagFilter": "111",
-      "lastModified": "2026-12-01 20:23:40",
-      "reportingGroup": "ZTF"
-    },
-    {
-      "name": "AT 2026allh",
-      "url": "https://www.wis-tns.org/object/2026allh",
-      "objectId": "227174",
-      "received": "2026-12-01 20:11:20",
-      "receivedTimestamp": "2026-12-01T20:11:20+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-11-13 03:55:16.000",
-      "discoveryMag": "23.24",
-      "discoveryMagFilter": "163",
-      "lastModified": "2026-12-01 20:11:21",
       "reportingGroup": "SGLF"
     }
   ]
