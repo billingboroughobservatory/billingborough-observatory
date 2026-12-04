@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:08:57.179248+00:00",
+  "generated": "2026-12-04T21:08:57.263690+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
@@ -10,11 +10,11 @@
       "received": "2026-12-04 19:49:22",
       "receivedTimestamp": "2026-12-04T19:49:22+00:00",
       "objectType": "AT",
-      "classification": "",
+      "classification": "CV",
       "discoveryDate": "2026-12-04 03:01:52.000",
       "discoveryMag": "13.7",
       "discoveryMagFilter": "1",
-      "lastModified": "2026-12-04 19:49:24",
+      "lastModified": "2026-12-04 20:00:03",
       "reportingGroup": "None"
     },
     {
