@@ -2,10 +2,26 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-04T17:22:46.039766+00:00",
+  "generated": "2026-12-05T00:08:26.322063+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
+    {
+      "comet": "C/2026 A2 (Bok)",
+      "mpcName": "K26A020",
+      "icqName": "2026A2",
+      "observationDate": "2026-12-04 14:29:04",
+      "observer": "Teerasak Thaluang",
+      "observerCode": "THA",
+      "association": "",
+      "country": "Thailand",
+      "location": "SSTAC, Pak Chong (MPC O58)",
+      "method": "Unfiltered total CCD/CMOS magnitude",
+      "methodCode": "C",
+      "magnitude": "13.0",
+      "conditions": null,
+      "cobsUrl": "https://cobs.si/comet/2723/"
+    },
     {
       "comet": "220P/McNaught",
       "mpcName": "220P",
@@ -135,36 +151,20 @@
       "cobsUrl": "https://cobs.si/comet/393/"
     },
     {
-      "comet": "2P/Encke",
-      "mpcName": "2P",
-      "icqName": "0002",
-      "observationDate": "2026-12-03 19:11:59",
-      "observer": "Mark Phillips",
-      "observerCode": "PHI02",
-      "association": "British Astronomical Association",
+      "comet": "220P/McNaught",
+      "mpcName": "220P",
+      "icqName": "0220",
+      "observationDate": "2026-12-03 20:00:00",
+      "observer": "Douglas Heggie",
+      "observerCode": "HEG",
+      "association": "",
       "country": "United Kingdom",
-      "location": "",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "12.8",
+      "location": "ASERO, Valdin",
+      "method": "CCD Visual equivalent",
+      "methodCode": "Z",
+      "magnitude": "16.1",
       "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/41/"
-    },
-    {
-      "comet": "C/2024 T5 (ATLAS)",
-      "mpcName": "K24T050",
-      "icqName": "2024T5",
-      "observationDate": "2026-12-03 15:36:00",
-      "observer": "Andrew Pearce",
-      "observerCode": "PEA",
-      "association": "International Comet Quarterly",
-      "country": "Australia",
-      "location": "Nedlands, W. Australia",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "13.2",
-      "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/2579/"
+      "cobsUrl": "https://cobs.si/comet/130/"
     }
   ]
 }
