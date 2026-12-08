@@ -2,10 +2,26 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-08T02:56:11.084017+00:00",
+  "generated": "2026-12-08T14:13:53.212924+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
+    {
+      "comet": "29P/Schwassmann-Wachmann",
+      "mpcName": "29P",
+      "icqName": "0029",
+      "observationDate": "2026-12-08 06:00:00",
+      "observer": "Mark Phillips",
+      "observerCode": "PHI02",
+      "association": "British Astronomical Association",
+      "country": "United Kingdom",
+      "location": "",
+      "method": "Unfiltered total CCD/CMOS magnitude",
+      "methodCode": "C",
+      "magnitude": "11.8",
+      "conditions": null,
+      "cobsUrl": "https://cobs.si/comet/57/"
+    },
     {
       "comet": "220P/McNaught",
       "mpcName": "220P",
@@ -149,22 +165,6 @@
       "magnitude": "14.6",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/2/"
-    },
-    {
-      "comet": "C/2024 T5 (ATLAS)",
-      "mpcName": "K24T050",
-      "icqName": "2024T5",
-      "observationDate": "2026-12-06 15:19:03",
-      "observer": "Andrew Pearce",
-      "observerCode": "PEA",
-      "association": "International Comet Quarterly",
-      "country": "Australia",
-      "location": "Nedlands, W. Australia",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "13.0",
-      "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/2579/"
     }
   ]
 }
