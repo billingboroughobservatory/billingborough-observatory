@@ -1,8 +1,64 @@
 {
-  "generated": "2026-12-10T08:11:13.656823+00:00",
+  "generated": "2026-12-10T09:11:13.756359+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "AT 2026amvl",
+      "url": "https://www.wis-tns.org/object/2026amvl",
+      "objectId": "228134",
+      "received": "2026-12-10 05:44:32",
+      "receivedTimestamp": "2026-12-10T05:44:32+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-06 10:07:42.000",
+      "discoveryMag": "20.0253",
+      "discoveryMagFilter": "110",
+      "lastModified": "2026-12-10 08:15:31",
+      "reportingGroup": "ZTF"
+    },
+    {
+      "name": "AT 2026amvr",
+      "url": "https://www.wis-tns.org/object/2026amvr",
+      "objectId": "228140",
+      "received": "2026-12-10 08:10:38",
+      "receivedTimestamp": "2026-12-10T08:10:38+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-01 04:47:51.000",
+      "discoveryMag": "24.9",
+      "discoveryMagFilter": "183",
+      "lastModified": "2026-12-10 08:10:39",
+      "reportingGroup": "None"
+    },
+    {
+      "name": "AT 2026amvq",
+      "url": "https://www.wis-tns.org/object/2026amvq",
+      "objectId": "228139",
+      "received": "2026-12-10 08:10:11",
+      "receivedTimestamp": "2026-12-10T08:10:11+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-01 07:14:00.000",
+      "discoveryMag": "24.14",
+      "discoveryMagFilter": "184",
+      "lastModified": "2026-12-10 08:10:11",
+      "reportingGroup": "None"
+    },
+    {
+      "name": "AT 2026amvp",
+      "url": "https://www.wis-tns.org/object/2026amvp",
+      "objectId": "228138",
+      "received": "2026-12-10 08:09:25",
+      "receivedTimestamp": "2026-12-10T08:09:25+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-01 03:32:15.000",
+      "discoveryMag": "23.98",
+      "discoveryMagFilter": "182",
+      "lastModified": "2026-12-10 08:09:31",
+      "reportingGroup": "None"
+    },
     {
       "name": "AT 2026amvo",
       "url": "https://www.wis-tns.org/object/2026amvo",
@@ -72,20 +128,6 @@
       "discoveryMagFilter": "71",
       "lastModified": "2026-12-10 05:44:49",
       "reportingGroup": "ATLAS"
-    },
-    {
-      "name": "AT 2026amvl",
-      "url": "https://www.wis-tns.org/object/2026amvl",
-      "objectId": "228134",
-      "received": "2026-12-10 05:44:32",
-      "receivedTimestamp": "2026-12-10T05:44:32+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-12-06 10:07:42.000",
-      "discoveryMag": "20.0253",
-      "discoveryMagFilter": "110",
-      "lastModified": "2026-12-10 05:44:36",
-      "reportingGroup": "ZTF"
     },
     {
       "name": "AT 2026amvj",
@@ -379,48 +421,6 @@
       "discoveryMag": "21.8548",
       "discoveryMagFilter": "23",
       "lastModified": "2026-12-09 22:22:10",
-      "reportingGroup": "DESIRT"
-    },
-    {
-      "name": "AT 2026amuq",
-      "url": "https://www.wis-tns.org/object/2026amuq",
-      "objectId": "228113",
-      "received": "2026-12-09 22:19:37",
-      "receivedTimestamp": "2026-12-09T22:19:37+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-09-10 08:43:25.352",
-      "discoveryMag": "21.3099",
-      "discoveryMagFilter": "23",
-      "lastModified": "2026-12-09 22:19:40",
-      "reportingGroup": "DESIRT"
-    },
-    {
-      "name": "AT 2026amup",
-      "url": "https://www.wis-tns.org/object/2026amup",
-      "objectId": "228112",
-      "received": "2026-12-09 22:18:58",
-      "receivedTimestamp": "2026-12-09T22:18:58+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-09-21 08:39:23.082",
-      "discoveryMag": "22.2037",
-      "discoveryMagFilter": "22",
-      "lastModified": "2026-12-09 22:19:02",
-      "reportingGroup": "DESIRT"
-    },
-    {
-      "name": "AT 2026amuo",
-      "url": "https://www.wis-tns.org/object/2026amuo",
-      "objectId": "228111",
-      "received": "2026-12-09 22:17:50",
-      "receivedTimestamp": "2026-12-09T22:17:50+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-09-04 09:28:00.776",
-      "discoveryMag": "21.2525",
-      "discoveryMagFilter": "23",
-      "lastModified": "2026-12-09 22:17:52",
       "reportingGroup": "DESIRT"
     }
   ]
