@@ -2,7 +2,7 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-18T00:29:30.055326+00:00",
+  "generated": "2026-12-18T05:51:16.687662+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
@@ -69,6 +69,22 @@
       "magnitude": "13.7",
       "conditions": ":",
       "cobsUrl": "https://cobs.si/comet/41/"
+    },
+    {
+      "comet": "C/2026 X2 (Liao-Gao)",
+      "mpcName": "K26X020",
+      "icqName": "2026X2",
+      "observationDate": "2026-12-17 12:36:00",
+      "observer": "Mike Olason",
+      "observerCode": "OLA",
+      "association": "",
+      "country": "United States",
+      "location": "Tucson Arizona",
+      "method": "CCD Visual equivalent",
+      "methodCode": "Z",
+      "magnitude": "12.8",
+      "conditions": null,
+      "cobsUrl": "https://cobs.si/comet/2816/"
     },
     {
       "comet": "78P/Gehrels",
@@ -149,22 +165,6 @@
       "magnitude": "13.1",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/2579/"
-    },
-    {
-      "comet": "11P/Tempel-Swift-LINEAR",
-      "mpcName": "11P",
-      "icqName": "0011",
-      "observationDate": "2026-12-16 21:35:59",
-      "observer": "Maik Meyer",
-      "observerCode": "MEY",
-      "association": "VdS Fachgruppe Kometen",
-      "country": "Germany",
-      "location": "",
-      "method": "Johnson/Bessel/Kron/Cousins V with CCD/CMOS",
-      "methodCode": "V",
-      "magnitude": "15.9",
-      "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/483/"
     }
   ]
 }
