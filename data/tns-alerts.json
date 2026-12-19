@@ -1,8 +1,36 @@
 {
-  "generated": "2026-12-19T02:14:30.500550+00:00",
+  "generated": "2026-12-19T04:14:30.888515+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "AT 2026aocp",
+      "url": "https://www.wis-tns.org/object/2026aocp",
+      "objectId": "229150",
+      "received": "2026-12-19 03:53:57",
+      "receivedTimestamp": "2026-12-19T03:53:57+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-16 03:04:51.997",
+      "discoveryMag": "20.053",
+      "discoveryMagFilter": "110",
+      "lastModified": "2026-12-19 03:54:00",
+      "reportingGroup": "None"
+    },
+    {
+      "name": "AT 2026aoco",
+      "url": "https://www.wis-tns.org/object/2026aoco",
+      "objectId": "229149",
+      "received": "2026-12-19 03:13:56",
+      "receivedTimestamp": "2026-12-19T03:13:56+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-18 03:16:16.000",
+      "discoveryMag": "19.298",
+      "discoveryMagFilter": "112",
+      "lastModified": "2026-12-19 03:13:58",
+      "reportingGroup": "None"
+    },
     {
       "name": "AT 2026amvh",
       "url": "https://www.wis-tns.org/object/2026amvh",
@@ -394,34 +422,6 @@
       "discoveryMagFilter": "183",
       "lastModified": "2026-12-18 19:39:11",
       "reportingGroup": "None"
-    },
-    {
-      "name": "AT 2026aobq",
-      "url": "https://www.wis-tns.org/object/2026aobq",
-      "objectId": "229124",
-      "received": "2026-12-18 19:38:18",
-      "receivedTimestamp": "2026-12-18T19:38:18+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2026-12-01 07:22:04.000",
-      "discoveryMag": "26.379",
-      "discoveryMagFilter": "184",
-      "lastModified": "2026-12-18 19:38:19",
-      "reportingGroup": "None"
-    },
-    {
-      "name": "SN 2026anfx",
-      "url": "https://www.wis-tns.org/object/2026anfx",
-      "objectId": "228431",
-      "received": "2026-12-13 13:03:31",
-      "receivedTimestamp": "2026-12-13T13:03:31+00:00",
-      "objectType": "SN",
-      "classification": "SN Ia",
-      "discoveryDate": "2026-12-13 00:01:03.936",
-      "discoveryMag": "19.226",
-      "discoveryMagFilter": "72",
-      "lastModified": "2026-12-18 19:23:02",
-      "reportingGroup": "ATLAS"
     }
   ]
 }
