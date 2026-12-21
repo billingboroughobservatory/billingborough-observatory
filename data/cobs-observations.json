@@ -2,7 +2,7 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-20T22:45:35.558451+00:00",
+  "generated": "2026-12-21T01:59:10.573458+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
