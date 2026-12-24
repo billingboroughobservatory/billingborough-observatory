@@ -2,7 +2,7 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-24T16:23:37.813814+00:00",
+  "generated": "2026-12-24T21:28:07.425502+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
@@ -80,9 +80,9 @@
       "association": "Society for Interplanetary Matter",
       "country": "Slovakia",
       "location": "",
-      "method": "SLOAN/SDSS i′ with CCD/CMOS",
-      "methodCode": "h",
-      "magnitude": "12.4",
+      "method": "Gunn g or SLOAN/SDSS g' with CCD/CMOS",
+      "methodCode": "g",
+      "magnitude": "13.5",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/2723/"
     },
@@ -96,9 +96,9 @@
       "association": "Society for Interplanetary Matter",
       "country": "Slovakia",
       "location": "",
-      "method": "Gunn g or SLOAN/SDSS g' with CCD/CMOS",
-      "methodCode": "g",
-      "magnitude": "13.5",
+      "method": "SLOAN/SDSS i′ with CCD/CMOS",
+      "methodCode": "h",
+      "magnitude": "12.4",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/2723/"
     },
@@ -151,20 +151,20 @@
       "cobsUrl": "https://cobs.si/comet/41/"
     },
     {
-      "comet": "123P/West-Hartley",
-      "mpcName": "123P",
-      "icqName": "0123",
-      "observationDate": "2026-12-22 19:26:23",
-      "observer": "Toru Yusa",
-      "observerCode": "YUS",
-      "association": "International Comet Quarterly",
-      "country": "Japan",
-      "location": "",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "17.4",
+      "comet": "112P/Urata-Niijima",
+      "mpcName": "112P",
+      "icqName": "0112",
+      "observationDate": "2026-12-23 02:24:00",
+      "observer": "Uwe Pilz",
+      "observerCode": "PIL01",
+      "association": "VdS Fachgruppe Kometen",
+      "country": "Germany",
+      "location": "Leipzig",
+      "method": "CCD Visual equivalent",
+      "methodCode": "Z",
+      "magnitude": "15.4",
       "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/88/"
+      "cobsUrl": "https://cobs.si/comet/520/"
     }
   ]
 }
