@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-24T23:04:25.047783+00:00",
+  "generated": "2026-12-25T00:04:25.946057+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "AT 2026apxg",
+      "url": "https://www.wis-tns.org/object/2026apxg",
+      "objectId": "230743",
+      "received": "2026-12-24 23:54:45",
+      "receivedTimestamp": "2026-12-24T23:54:45+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-12-24 23:02:15.360",
+      "discoveryMag": "15.73",
+      "discoveryMagFilter": "1",
+      "lastModified": "2026-12-24 23:54:47",
+      "reportingGroup": "XOSS"
+    },
     {
       "name": "AT 2026apxf",
       "url": "https://www.wis-tns.org/object/2026apxf",
@@ -407,20 +421,6 @@
       "discoveryMag": "16.584",
       "discoveryMagFilter": "75",
       "lastModified": "2026-12-24 21:17:31",
-      "reportingGroup": "None"
-    },
-    {
-      "name": "AT 2016jpc",
-      "url": "https://www.wis-tns.org/object/2016jpc",
-      "objectId": "230713",
-      "received": "2026-12-24 21:17:23",
-      "receivedTimestamp": "2026-12-24T21:17:23+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2016-05-14 11:19:52.000",
-      "discoveryMag": "17.312",
-      "discoveryMagFilter": "75",
-      "lastModified": "2026-12-24 21:17:29",
       "reportingGroup": "None"
     }
   ]
