@@ -151,6 +151,17 @@
 
 .watch-views figcaption strong { color: var(--light-text); }
 
+/* Invitation to testers */
+
+.tester-invite { margin-bottom: 0; padding: 40px; }
+.tester-invite h2 { font-size: clamp(26px, 3.5vw, 34px); margin-bottom: 14px; }
+.tester-invite p, .tester-invite ul { max-width: 760px; }
+.tester-invite ul { margin: 18px 0; padding-left: 22px; color: var(--light-muted); }
+.tester-invite li { margin-bottom: 8px; }
+.tester-invite .button { display: inline-block; margin: 24px 0 18px; }
+.tester-invite .tester-small { font-size: 13px; }
+#testers { scroll-margin-top: 110px; }
+
 .watch-table-wrap { overflow-x: auto; }
 
 .watch-table {
@@ -189,6 +200,8 @@
     .watch-grid { grid-template-columns: 1fr; }
     .watch-hero-image { max-width: 360px; }
     #colours { scroll-margin-top: 215px; }
+    #testers { scroll-margin-top: 300px; }
+    .tester-invite { padding: 28px 24px; }
     .watch-schemes, .watch-views { grid-template-columns: repeat(2, 1fr); gap: 30px 18px; }
 }
 
