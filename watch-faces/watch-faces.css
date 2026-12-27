@@ -1,0 +1,203 @@
+/* Extra styles for the watch faces section. Colours and fonts come from the main style.css. */
+
+/* Gallery */
+
+.watch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.watch-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #dce3e9;
+    border-radius: 10px;
+    background: white;
+    color: var(--light-text);
+    transition: box-shadow .2s ease;
+}
+
+.watch-card:hover { box-shadow: 0 20px 50px rgba(0,0,0,.12); }
+
+.watch-card-image {
+    display: grid;
+    place-items: center;
+    padding: 34px;
+    background:
+        radial-gradient(circle at 50% 45%, rgba(82,139,201,.30), transparent 62%),
+        var(--bg);
+}
+
+.watch-card-image img {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+}
+
+.watch-card-text { padding: 30px; }
+
+.watch-card h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.watch-card p {
+    margin: 0;
+    color: var(--light-muted);
+    font-size: 14px;
+}
+
+.watch-status {
+    display: inline-block;
+    margin-bottom: 16px;
+    padding: 4px 12px;
+    border: 1px solid #b9c6d2;
+    border-radius: 999px;
+    color: #285f8f;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* A lone watch face is shown wide. With two or more, the normal grid takes over. */
+
+@media (min-width: 821px) {
+    .watch-card:only-child {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .watch-card:only-child .watch-card-text { align-self: center; padding: 50px; }
+    .watch-card:only-child h3 { font-size: 34px; }
+    .watch-card:only-child p { font-size: 16px; }
+}
+
+/* A watch face's own page */
+
+.watch-hero { align-items: center; }
+
+.watch-hero h1 { margin-bottom: 18px; }
+
+.page-hero .watch-hero .eyebrow { color: var(--accent); }
+
+.watch-hero .watch-intro {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.page-hero p.watch-note {
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.watch-hero .watch-status {
+    margin: 0;
+    padding: 11px 18px;
+    border-color: rgba(142,197,255,.45);
+    border-radius: 6px;
+    color: var(--accent);
+    font-size: 13px;
+}
+
+.watch-hero-image {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.watch-schemes,
+.watch-views {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 30px;
+}
+
+.watch-schemes figure,
+.watch-views figure {
+    margin: 0;
+    text-align: center;
+}
+
+.watch-schemes img,
+.watch-views img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.watch-schemes figcaption,
+.watch-views figcaption {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.watch-views figcaption { color: var(--light-muted); }
+
+.watch-schemes figcaption strong,
+.watch-views figcaption strong {
+    display: block;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+    color: var(--text);
+}
+
+.watch-views figcaption strong { color: var(--light-text); }
+
+.watch-table-wrap { overflow-x: auto; }
+
+.watch-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    text-align: left;
+}
+
+.watch-table th,
+.watch-table td {
+    padding: 14px 18px 14px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+.watch-table thead th {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.watch-table tbody th {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 17px;
+}
+
+.watch-table td { color: var(--muted); }
+.watch-table td:nth-child(n+3) { white-space: nowrap; }
+
+.article ol,
+.article ul { max-width: 760px; color: var(--light-muted); }
+
+.article a:not(.text-link) { color: #285f8f; text-decoration: underline; }
+
+@media (max-width: 820px) {
+    .watch-grid { grid-template-columns: 1fr; }
+    .watch-hero-image { max-width: 360px; }
+    #colours { scroll-margin-top: 215px; }
+    .watch-schemes, .watch-views { grid-template-columns: repeat(2, 1fr); gap: 30px 18px; }
+}
+
+@media (max-width: 520px) {
+    .watch-views { grid-template-columns: 1fr; }
+    .watch-table { font-size: 14px; }
+    .watch-table thead { display: none; }
+    .watch-table tr { display: block; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .watch-table th, .watch-table td { display: block; padding: 2px 0; border: 0; }
+    .watch-table td:nth-child(3)::before { content: "Northern: "; }
+    .watch-table td:nth-child(4)::before { content: "Southern: "; }
+}
