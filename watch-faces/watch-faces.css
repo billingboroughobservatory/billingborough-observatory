@@ -4,7 +4,7 @@
 
 .watch-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 18px;
 }
 
@@ -213,4 +213,19 @@
     .watch-table th, .watch-table td { display: block; padding: 2px 0; border: 0; }
     .watch-table td:nth-child(3)::before { content: "Northern: "; }
     .watch-table td:nth-child(4)::before { content: "Southern: "; }
+}
+
+/* Science faces */
+
+#views, #hours, #showers, #planets { scroll-margin-top: 110px; }
+#views + .section-dark { padding-top: 0; }
+.watch-table-plain td:nth-child(3) { white-space: normal; }
+
+@media (max-width: 820px) {
+    #views, #hours, #showers, #planets { scroll-margin-top: 215px; }
+}
+
+@media (max-width: 520px) {
+    .watch-table-plain td:nth-child(3)::before,
+    .watch-table-plain td:nth-child(4)::before { content: none; }
 }
