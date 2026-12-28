@@ -2,10 +2,26 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-28T08:50:38.814113+00:00",
+  "generated": "2026-12-28T19:58:13.404677+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
+    {
+      "comet": "C/2026 A2 (Bok)",
+      "mpcName": "K26A020",
+      "icqName": "2026A2",
+      "observationDate": "2026-12-28 16:49:47",
+      "observer": "Matteo Lombardo",
+      "observerCode": "LOM01",
+      "association": "U.A.I. Sezione Comete",
+      "country": "Italy",
+      "location": "Zen Observatory, Scandicci (MPC M26)",
+      "method": "Unfiltered total CCD/CMOS magnitude",
+      "methodCode": "C",
+      "magnitude": "12.6",
+      "conditions": null,
+      "cobsUrl": "https://cobs.si/comet/2723/"
+    },
     {
       "comet": "78P/Gehrels",
       "mpcName": "78P",
@@ -149,22 +165,6 @@
       "magnitude": "16.2",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/74/"
-    },
-    {
-      "comet": "10P/Tempel",
-      "mpcName": "10P",
-      "icqName": "0010",
-      "observationDate": "2026-12-27 12:14:24",
-      "observer": "Toru Yusa",
-      "observerCode": "YUS",
-      "association": "International Comet Quarterly",
-      "country": "Japan",
-      "location": "",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "14.2",
-      "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/53/"
     }
   ]
 }
