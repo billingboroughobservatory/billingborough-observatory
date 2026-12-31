@@ -1,8 +1,36 @@
 {
-  "generated": "2026-12-31T01:06:29.922540+00:00",
+  "generated": "2026-12-31T02:06:31.320678+00:00",
   "source": "TNS hourly public-object feed (rolling 24 hours)",
   "count": 30,
   "alerts": [
+    {
+      "name": "AT 2026atvy",
+      "url": "https://www.wis-tns.org/object/2026atvy",
+      "objectId": "235070",
+      "received": "2026-12-31 01:29:24",
+      "receivedTimestamp": "2026-12-31T01:29:24+00:00",
+      "objectType": "AT",
+      "classification": "",
+      "discoveryDate": "2026-10-27 05:19:15.000",
+      "discoveryMag": "25.35",
+      "discoveryMagFilter": "182",
+      "lastModified": "2026-12-31 01:29:25",
+      "reportingGroup": "None"
+    },
+    {
+      "name": "SN 2026aodx",
+      "url": "https://www.wis-tns.org/object/2026aodx",
+      "objectId": "229184",
+      "received": "2026-12-19 09:59:44",
+      "receivedTimestamp": "2026-12-19T09:59:44+00:00",
+      "objectType": "SN",
+      "classification": "SN Ibn",
+      "discoveryDate": "2026-12-19 06:22:58.995",
+      "discoveryMag": "19.7138",
+      "discoveryMagFilter": "111",
+      "lastModified": "2026-12-31 01:03:59",
+      "reportingGroup": "ZTF"
+    },
     {
       "name": "AT 2026atvx",
       "url": "https://www.wis-tns.org/object/2026atvx",
@@ -393,34 +421,6 @@
       "discoveryMag": "17.122",
       "discoveryMagFilter": "75",
       "lastModified": "2026-12-30 21:17:18",
-      "reportingGroup": "None"
-    },
-    {
-      "name": "AT 2019abbp",
-      "url": "https://www.wis-tns.org/object/2019abbp",
-      "objectId": "230667",
-      "received": "2026-12-24 20:02:19",
-      "receivedTimestamp": "2026-12-24T20:02:19+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2019-04-09 21:23:34.000",
-      "discoveryMag": "16.487",
-      "discoveryMagFilter": "75",
-      "lastModified": "2026-12-30 21:16:49",
-      "reportingGroup": "None"
-    },
-    {
-      "name": "AT 2017klc",
-      "url": "https://www.wis-tns.org/object/2017klc",
-      "objectId": "230666",
-      "received": "2026-12-24 20:02:19",
-      "receivedTimestamp": "2026-12-24T20:02:19+00:00",
-      "objectType": "AT",
-      "classification": "",
-      "discoveryDate": "2017-03-19 00:59:51.000",
-      "discoveryMag": "14.625",
-      "discoveryMagFilter": "75",
-      "lastModified": "2026-12-30 21:16:10",
       "reportingGroup": "None"
     }
   ]
