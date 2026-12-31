@@ -2,7 +2,7 @@
   "source": "COBS — Comet OBServation database",
   "sourceUrl": "https://cobs.si/recent/",
   "apiUrl": "https://cobs.si/api/obs_list.api",
-  "generated": "2026-12-31T01:55:52.398669+00:00",
+  "generated": "2026-12-31T09:17:33.448622+00:00",
   "apiVersion": "1.5",
   "observationCount": 10,
   "observations": [
@@ -135,6 +135,22 @@
       "cobsUrl": "https://cobs.si/comet/2579/"
     },
     {
+      "comet": "C/2026 A2 (Bok)",
+      "mpcName": "K26A020",
+      "icqName": "2026A2",
+      "observationDate": "2026-12-30 09:35:59",
+      "observer": "Osamu Miyazaki",
+      "observerCode": "MIY01",
+      "association": "International Comet Quarterly",
+      "country": "Japan",
+      "location": "",
+      "method": "In-Out method",
+      "methodCode": "S",
+      "magnitude": "12.3",
+      "conditions": null,
+      "cobsUrl": "https://cobs.si/comet/2723/"
+    },
+    {
       "comet": "C/2024 R4 (PANSTARRS)",
       "mpcName": "K24R040",
       "icqName": "2024R4",
@@ -149,22 +165,6 @@
       "magnitude": "15.2",
       "conditions": null,
       "cobsUrl": "https://cobs.si/comet/2563/"
-    },
-    {
-      "comet": "2P/Encke",
-      "mpcName": "2P",
-      "icqName": "0002",
-      "observationDate": "2026-12-30 09:07:11",
-      "observer": "Toru Yusa",
-      "observerCode": "YUS",
-      "association": "International Comet Quarterly",
-      "country": "Japan",
-      "location": "",
-      "method": "Unfiltered total CCD/CMOS magnitude",
-      "methodCode": "C",
-      "magnitude": "11.0",
-      "conditions": null,
-      "cobsUrl": "https://cobs.si/comet/41/"
     }
   ]
 }
